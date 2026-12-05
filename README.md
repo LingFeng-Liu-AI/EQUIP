@@ -32,6 +32,10 @@ The following figure summarizes the representation-shaping and optimization-cond
 
 ![Propagator-Conditioned Optimization Perspective](assets/introduction.png)
 
+## Technical Supplement
+
+Additional theoretical analysis and proofs for PCO and EQUIP, omitted from the main paper due to space constraints, are available in the [technical supplement](assets/supplement.pdf). It covers initialization margins, early gradient pressure, optimization geometry, and EQUIP's theoretical guarantees.
+
 ## Repository Structure
 
 The main files and directories are organized as follows:
@@ -40,7 +44,8 @@ The main files and directories are organized as follows:
 EQUIP/
 ├── assets/
 │   ├── introduction.pdf
-│   └── introduction.png
+│   ├── introduction.png
+│   └── supplement.pdf
 ├── dataset/
 │   └── douban-book/
 │       └── douban-book.inter
@@ -52,7 +57,7 @@ EQUIP/
 - `equip.py`: EQUIP implementation and configuration.
 - `train.py`: Training and evaluation entry point based on RecBole.
 - `dataset/`: Dataset files in RecBole format.
-- `assets/`: Illustrations used in this README.
+- `assets/`: Illustrations used in this README and the paper's technical supplement.
 
 ## Environment Setup
 
