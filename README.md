@@ -6,7 +6,7 @@ This repository contains the official implementation of the paper **"Revisiting 
 
 **Authors:**
 
-Lingfeng Liu<sup>1</sup>, Hongyu Gu<sup>2</sup>, Ying Sun<sup>3,4</sup>, Shijin Wang<sup>5</sup>, Chao Wang<sup>1,6</sup>\*
+Lingfeng Liu<sup>1</sup>, Hongyu Gu<sup>2</sup>, Ying Sun<sup>3,4</sup>, Shijin Wang<sup>5,6</sup>, Chao Wang<sup>1,5</sup>\*
 
 *<sup>1</sup>School of Artificial Intelligence and Data Science, University of Science and Technology of China, Hefei, China*
 
@@ -16,9 +16,9 @@ Lingfeng Liu<sup>1</sup>, Hongyu Gu<sup>2</sup>, Ying Sun<sup>3,4</sup>, Shijin 
 
 *<sup>4</sup>National Key Laboratory of Big Data and Decision, Changsha, China*
 
-*<sup>5</sup>iFLYTEK AI Research, Hefei, China*
+*<sup>5</sup>State Key Laboratory of Cognitive Intelligence, Hefei, China*
 
-*<sup>6</sup>State Key Laboratory of Cognitive Intelligence, Hefei, China*
+*<sup>6</sup>iFLYTEK AI Research, Hefei, China*
 
 \*Corresponding author: Chao Wang ([wangchaoai@ustc.edu.cn](mailto:wangchaoai@ustc.edu.cn)).
 
