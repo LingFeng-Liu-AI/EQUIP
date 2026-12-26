@@ -99,7 +99,7 @@ python train.py
 
 ## Citation
 
-If you use EQUIP in your research, please cite our paper.
+If you find our work helpful for your research, please cite our paper:
 
 ```bibtex
 @misc{liu2026revisitinggraphcollaborativefiltering,
