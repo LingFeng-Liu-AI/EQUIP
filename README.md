@@ -96,3 +96,19 @@ After activating the environment and installing the dependencies, run the follow
 ```bash
 python train.py
 ```
+
+## Citation
+
+If you use EQUIP in your research, please cite our paper.
+
+```bibtex
+@misc{liu2026revisitinggraphcollaborativefiltering,
+      title={Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective},
+      author={Lingfeng Liu and Hongyu Gu and Ying Sun and Shijin Wang and Chao Wang},
+      year={2026},
+      eprint={2612.09108},
+      archivePrefix={arXiv},
+      primaryClass={cs.IR},
+      url={https://arxiv.org/abs/2612.09108},
+}
+```
